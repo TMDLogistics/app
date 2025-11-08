@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Movello App — Costa Blanca Soft Launch</title>
+  <meta name="description" content="Movello local soft‑launch app for Costa Blanca (Benidorm, Albir, Altea, La Nucía, Villajoyosa)."/>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#064B32"/>
+  <link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo"></span>
+      <strong>Movello</strong>
+      <span class="tag">Costa Blanca • Soft Launch</span>
+    </div>
+    <nav class="nav">
+      <button data-nav="customer">Customer</button>
+      <button data-nav="driver">Driver</button>
+      <button data-nav="admin">Admin</button>
+      <button id="installBtn" class="ghost">Install App</button>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="foot">© <span id="y"></span> Movello — Test Mode • No real payments • Phone numbers hidden</footer>
+
+  <script src="app.js"></script>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

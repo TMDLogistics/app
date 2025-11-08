@@ -1,0 +1,23 @@
+:root{--green:#064B32;--ink:#0b0f12;--muted:#6b7280;--bg:#f6f7f9;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--ink)}
+.topbar{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#fff;border-bottom:1px solid #e5e7eb}
+.brand{display:flex;gap:10px;align-items:center}.brand .logo{width:28px;height:28px;border-radius:8px;background:var(--green);display:inline-block}
+.brand .tag{color:#0EA596;font-size:12px;margin-left:8px}
+.nav button{margin:0 4px;padding:8px 12px;border-radius:10px;border:1px solid #e5e7eb;background:#fff;font-weight:600}
+.nav .ghost{border-style:dashed;color:var(--muted)}
+main{max-width:1100px;margin:24px auto;padding:0 16px;display:grid;gap:16px}
+.card{background:var(--card);border:1px solid rgba(0,0,0,.06);border-radius:14px;box-shadow:0 1px 0 rgba(0,0,0,.05);padding:16px}
+.grid{display:grid;gap:12px}.cols-2{grid-template-columns:repeat(2,1fr)}@media(max-width:800px){.cols-2{grid-template-columns:1fr}}
+h1{margin:0 0 6px 0}.muted{color:var(--muted)}
+.pill{display:inline-block;border:1px solid #e5e7eb;border-radius:999px;padding:6px 10px;background:#fff;font-weight:600;font-size:12px}
+.row{display:grid;gap:10px}.row.cols-2{grid-template-columns:repeat(2,1fr)}
+input,textarea,select{width:100%;padding:10px 12px;border:1px solid #e5e7eb;border-radius:10px;font:inherit;background:#fff}
+button.primary{background:var(--green);color:#fff;border:0}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid #eee;padding:8px;text-align:left;font-size:14px}
+.badge{font-size:12px;border-radius:8px;padding:3px 8px;background:#e6f4ef;color:#0b4b35}
+.foot{padding:16px;text-align:center;color:#6b7280;border-top:1px solid #e5e7eb}
+.status{font-weight:700}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}@media(max-width:800px){.kpi{grid-template-columns:repeat(2,1fr)}}
+.kpi .card{display:flex;flex-direction:column;gap:2px}
+.kpi .num{font-size:20px;font-weight:800}

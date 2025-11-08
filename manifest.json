@@ -1,0 +1,9 @@
+{
+  "name": "Movello",
+  "short_name": "Movello",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#064B32",
+  "icons": []
+}
